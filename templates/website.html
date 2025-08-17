@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Информационный сайт</title>
+<link rel="stylesheet" href="styles.css" />
+<style>
+    body {
+        font-family: 'Segoe UI', Arial, sans-serif;
+        background: #f4f6fa;
+        margin: 0;
+        padding: 0;
+        color: #222;
+    }
+    header {
+        background: #3a4a6b;
+        color: #fff;
+        padding: 40px 0 20px 0;
+        text-align: center;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+    }
+    nav {
+        background: #25304a;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    }
+    nav ul {
+        display: flex;
+        justify-content: center;
+        list-style: none;
+        margin: 0;
+        padding: 0;
+    }
+    nav ul a {
+        display: block;
+        padding: 18px 30px;
+        color: #fff;
+        text-decoration: none;
+        font-size: 1.1em;
+        letter-spacing: 0.5px;
+        transition: background 0.2s, color 0.2s;
+        border-bottom: 2px solid transparent;
+    }
+    nav ul a:hover, nav ul a:focus {
+        background: #425b8c;
+        color: #ffb347;
+        border-bottom: 2px solid #ffb347;
+    }
+    section {
+        background: #fff;
+        margin: 32px auto;
+        max-width: 700px;
+        border-radius: 12px;
+        box-shadow: 0 4px 24px rgba(0,0,0,0.10);
+        padding: 32px 28px 24px 28px;
+    }
+    h2 {
+        color: #405379;
+        margin-top: 0;
+        font-weight: 600;
+        letter-spacing: 0.5px;
+    }
+    footer {
+        background: #25304a;
+        color: #fff;
+        text-align: center;
+        padding: 18px 0;
+        margin-top: 40px;
+        font-size: 1em;
+        letter-spacing: 0.5px;
+    }
+    @media (max-width: 800px) {
+        section {
+            max-width: 95%;
+            padding: 18px 8px 14px 8px;
+        }
+        nav ul a {
+            padding: 14px 10px;
+            font-size: 1em;
+        }
+    }
+</style>
+</head>
+<body>
+<header>
+    <h1>Добро пожаловать на наш сайт</h1>
+</header>
+<nav>
+    <ul>
+        <a href="{{ url_for('index') }}">Главная</a>
+        <a href="{{ url_for('news') }}">Новости</a>
+        <a href="{{ url_for('articles') }}">Статьи</a>
+        <a href="{{ url_for('contacts') }}">Контакты</a>
+    </ul>
+</nav>
+<section>
+    <h2>Актуальная информация</h2>
+    <p>Здесь размещается свежий контент.</p>
+</section>
+<section id="navigation">
+    <h2>Обеспечение удобства навигации</h2>
+    <p>Мы создаем интуитивно понятную структуру сайта и удобные меню для быстрого доступа к информации.</p>
+</section>
+<section id="content-updates">
+    <h2>Обновление контента</h2>
+    <p>Регулярно обновляем разделы сайта, чтобы предоставлять актуальную информацию.</p>
+</section>
+<section id="seo">
+    <h2>Оптимизация для поисковых систем</h2>
+    <p>Используем ключевые слова, мета-теги и дружественные URL для повышения видимости сайта в поисковых системах.</p>
+</section>
+<footer>
+    <p>&copy; 2024 Информационный сайт</p>
+</footer>
+</body>
+</html>

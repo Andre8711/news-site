@@ -1,0 +1,212 @@
+/* Общие стили */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f4f6fa;
+    background: #3a3b3b;
+    color: #222;
+}
+
+a {
+    color: #0077cc;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+a:hover {
+    color: #005fa3;
+    text-decoration: underline;
+}
+
+/* Шапка */
+header {
+    background: #222;
+    color: #fff;
+    padding: 30px 0 15px 0;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+}
+header h1 {
+    margin: 0 0 10px 0;
+    font-size: 2.5em;
+    letter-spacing: 1px;
+}
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+nav a {
+    color: #fff;
+    font-weight: 500;
+    font-size: 1.1em;
+    padding: 4px 10px;
+    border-radius: 4px;
+}
+nav a:hover {
+    background: #0077cc;
+    color: #fff;
+}
+
+/* Основной баннер */
+#main-banner {
+    position: relative;
+    width: 100%;
+    max-width: 1100px;
+    margin: 35px auto 40px auto;
+    overflow: hidden;
+    border-radius: 16px;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.10);
+    background: #fff;
+}
+.banner-slide {
+    display: flex;
+    align-items: stretch;
+}
+.banner-slide img {
+    width: 45%;
+    min-height: 220px;
+    object-fit: cover;
+    border-radius: 16px 0 0 16px;
+}
+.banner-content {
+    padding: 40px 35px;
+    width: 55%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.banner-content h2 {
+    margin: 0 0 18px 0;
+    font-size: 2.1em;
+    color: #0077cc;
+}
+.banner-content p {
+    margin: 0 0 22px 0;
+    color: #444;
+    font-size: 1.15em;
+}
+.banner-content a {
+    display: inline-block;
+    padding: 12px 28px;
+    background: #0077cc;
+    color: #fff;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 1.1em;
+    transition: background 0.2s;
+}
+.banner-content a:hover {
+    background: #005fa3;
+}
+
+/* Основная часть */
+main {
+    max-width: 1100px;
+    margin: 0 auto 40px auto;
+    padding: 0 20px;
+}
+section {
+    margin-bottom: 45px;
+    background: #fff;
+    border-radius: 12px;
+    padding: 35px 30px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.07);
+}
+h2 {
+    font-size: 2em;
+    margin-bottom: 25px;
+    color: #0077cc;
+}
+
+/* Новости */
+.news-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+    gap: 30px;
+}
+.news-item {
+    background: #f9f9f9;
+    border-radius: 8px;
+    padding: 22px 18px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+.news-item h3 {
+    margin: 0 0 10px 0;
+    font-size: 1.25em;
+}
+.news-item a {
+    color: #0077cc;
+    font-weight: bold;
+}
+.news-item a:hover {
+    color: #005fa3;
+}
+.news-item.politics { border-left: 4px solid #e74c3c; }
+.news-item.economy { border-left: 4px solid #27ae60; }
+.news-item.sport { border-left: 4 }
+
+footer {
+    background: #222;
+    color: #fff;
+    font-size: 0.95em;
+    padding: 18px 0 0 0;
+}
+.footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 10px;
+}
+.footer-section {
+    flex: 1 1 180px;
+    min-width: 140px;
+    margin: 0 8px 10px 0;
+    text-align: center;
+}
+.footer-section nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.footer-section nav ul li {
+    margin-bottom: 4px;
+}
+.footer-section a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 1em;
+    transition: color 0.2s;
+}
+.footer-section a:hover {
+    color: #ffd700;
+    text-decoration: underline;
+}
+.footer-section img {
+    width: 22px;
+    height: 22px;
+    margin: 0 3px;
+    vertical-align: middle;
+}
+.footer-bottom {
+    border-top: 1px solid #444;
+    text-align: center;
+    padding: 7px 0 5px 0;
+    font-size: 0.85em;
+    margin-top: 5px;
+}
+.footer-bottom a {
+    color: #fff;
+    margin: 0 5px;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+.footer-bottom a:hover {
+    color: #ffd700;
+    text-decoration: underline;}

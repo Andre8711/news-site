@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+<title>Современная научная статья</title>
+<style>
+  body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    line-height: 1.7;
+    margin: 0;
+    background: #f4f6fa;
+    color: #23252b;
+  }
+  header {
+    background: #2c3e50;
+    color: #fff;
+    padding: 40px 0 20px 0;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(44,62,80,0.07);
+    border-radius: 0 0 16px 16px;
+    margin-bottom: 30px;
+  }
+  h1 {
+    font-size: 2.3em;
+    margin-bottom: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+  }
+  nav {
+    background: #34495e;
+    box-shadow: 0 2px 8px rgba(44,62,80,0.05);
+    margin-bottom: 32px;
+  }
+  nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  nav ul li {
+    margin: 0 18px;
+  }
+  nav ul li a {
+    display: block;
+    padding: 16px 0;
+    color: #fff;
+    text-decoration: none;
+    font-size: 1.1em;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    transition: color 0.2s, border-bottom 0.2s;
+    border-bottom: 2px solid transparent;
+  }
+  nav ul li a:hover, nav ul li a:focus {
+    color: #f1c40f;
+    border-bottom: 2px solid #f1c40f;
+  }
+  article {
+    max-width: 800px;
+    margin: 0 auto 40px auto;
+    background: #fff;
+    padding: 36px 32px 28px 32px;
+    border-radius: 16px;
+    box-shadow: 0 4px 24px rgba(44,62,80,0.10);
+  }
+  h2 {
+    color: #2c3e50;
+    margin-top: 32px;
+    margin-bottom: 12px;
+    font-size: 1.3em;
+    font-weight: 600;
+    border-left: 4px solid #f1c40f;
+    padding-left: 12px;
+    background: linear-gradient(90deg, #f9e79f 0%, #fff 100%);
+    border-radius: 4px;
+  }
+  p {
+    margin-bottom: 15px;
+    font-size: 1.08em;
+  }
+  footer {
+    background: #34495e;
+    color: #fff;
+    text-align: center;
+    padding: 18px 0;
+    margin-top: 40px;
+    font-size: 1em;
+    letter-spacing: 0.5px;
+    border-radius: 16px 16px 0 0;
+  }
+  @media (max-width: 900px) {
+    article {
+      max-width: 98%;
+      padding: 18px 8px 14px 8px;
+    }
+    nav ul li {
+      margin: 0 8px;
+    }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>Современная научная статья</h1>
+</header>
+<nav>
+  <ul>
+   <a href="{{ url_for('index') }}">Главная</a>
+   <a href="{{ url_for('news') }}">Новости</a>
+   <a href="{{ url_for('articles') }}">Статьи</a>
+   <a href="{{ url_for('contacts') }}">Контакты</a>
+  </ul>
+</nav>
+<article>
+  <h2>Введение</h2>
+  <p>Эта статья демонстрирует пример современной научной публикации, выполненной с использованием HTML и CSS. Она включает структурированные разделы, стилизацию и оформление текста.</p>
+  <h2>Методы</h2>
+  <p>Используются современные веб-технологии для создания презентабельного и удобочитаемого вида научной статьи.</p>
+  <h2>Результаты</h2>
+  <p>Статья показывает, как можно оформить научный текст с помощью стандартных средств веб-разработки.</p>
+  <h2>Обсуждение</h2>
+  <p>Данный пример может служить шаблоном для создания более сложных и насыщенных научных публикаций.</p>
+  <h2>Заключение</h2>
+  <p>Использование HTML и CSS позволяет создавать современные, адаптивные и эстетичные научные статьи.</p>
+  </article>
+<footer>
+  <p>&copy; 2024 Научная публикация</p>
+</footer>
+</body>
+</html>

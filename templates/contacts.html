@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Список контактов</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+<style>
+    body {
+        font-family: 'Segoe UI', Arial, sans-serif;
+        background: #5d7bc2;
+        margin: 0;
+        padding: 0;
+    }
+    nav {
+        background: #23252b;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    }
+    nav ul {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        justify-content: center;
+    }
+    nav ul li {
+        margin: 0 20px;
+    }
+    nav ul li a {
+        display: block;
+        padding: 18px 0;
+        color: #fff;
+        font-size: 1.1em;
+        text-decoration: none;
+        letter-spacing: 0.5px;
+        transition: color 0.2s, border-bottom 0.2s;
+        border-bottom: 2px solid transparent;
+    }
+    nav ul li a:hover, nav ul li a:focus {
+        color: #ffb347;
+        border-bottom: 2px solid #ffb347;
+    }
+    h1 {
+        text-align: center;
+        color: #fff;
+        margin-top: 40px;
+        letter-spacing: 1px;
+        font-weight: 600;
+    }
+    .contacts-table-container {
+        display: flex;
+        justify-content: center;
+        margin: 40px 0;
+    }
+    table {
+        width: 90%;
+        max-width: 900px;
+        border-radius: 12px;
+        overflow: hidden;
+        border-collapse: collapse;
+        background: #fff;
+        box-shadow: 0 4px 24px rgba(0,0,0,0.13);
+    }
+    th, td {
+        padding: 16px 20px;
+        border-bottom: 1px solid #e6e6e6;
+        text-align: left;
+    }
+    th {
+        background: #f7f7f7;
+        color: #2b3246;
+        font-weight: 700;
+        font-size: 1.05em;
+        letter-spacing: 0.5px;
+    }
+    tr:last-child td {
+        border-bottom: none;
+    }
+    tr:hover td {
+        background: #f9f6ee;
+        transition: background 0.2s;
+    }
+    @media (max-width: 700px) {
+        table, th, td {
+            font-size: 0.95em;
+        }
+        .contacts-table-container {
+            margin: 20px 0;
+        }
+    }
+</style>
+</head>
+<body>
+    <nav>
+      <ul>
+        <a href="{{ url_for('index') }}">Главная</a>
+        <a href="{{ url_for('news') }}">Новости</a>
+        <a href="{{ url_for('articles') }}">Статьи</a>
+        <a href="{{ url_for('contacts') }}">Контакты</a>
+      </ul>
+    </nav>
+    <h1>Список контактов</h1>
+    <div class="contacts-table-container">
+    <table>
+        <tr>
+            <th>Фамилия</th>
+            <th>Имя</th>
+            <th>Отчество</th>
+            <th>Телефон</th>
+        </tr>
+        <tr>
+            <td>Иванов</td>
+            <td>Алексей</td>
+            <td>Петрович</td>
+            <td>+7 (900) 111-22-33</td>
+        </tr>
+        <tr>
+            <td>Петрова</td>
+            <td>Мария</td>
+            <td>Сергеевна</td>
+            <td>+7 (900) 222-33-44</td>
+        </tr>
+        <tr>
+            <td>Сидоров</td>
+            <td>Дмитрий</td>
+            <td>Алексеевич</td>
+            <td>+7 (900) 333-44-55</td>
+        </tr>
+        <tr>
+            <td>Кузнецова</td>
+            <td>Екатерина</td>
+            <td>Владимировна</td>

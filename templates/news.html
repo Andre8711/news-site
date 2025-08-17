@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+<title>Новости</title>
+<style>
+  body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f6fa;
+    color: #23252b;
+  }
+  header {
+    background: linear-gradient(90deg, #2c3e50 60%, #2980b9 100%);
+    color: #fff;
+    padding: 38px 0 22px 0;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(44,62,80,0.07);
+    letter-spacing: 1px;
+  }
+  h1 {
+    margin: 0;
+    font-size: 2.2em;
+    font-weight: 700;
+  }
+  nav {
+    background: #34495e;
+    box-shadow: 0 2px 8px rgba(44,62,80,0.05);
+    margin-bottom: 24px;
+  }
+  nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  nav ul li {
+    margin: 0 18px;
+  }
+  nav ul li a {
+    display: block;
+    padding: 16px 0;
+    color: #fff;
+    text-decoration: none;
+    font-size: 1.1em;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    transition: color 0.2s, border-bottom 0.2s;
+    border-bottom: 2px solid transparent;
+  }
+  nav ul li a:hover, nav ul li a:focus {
+    color: #f1c40f;
+    border-bottom: 2px solid #f1c40f;
+  }
+  .section {
+    max-width: 800px;
+    margin: 32px auto;
+    background-color: #fff;
+    border-radius: 14px;
+    box-shadow: 0 4px 24px rgba(44,62,80,0.10);
+    padding: 32px 28px 24px 28px;
+  }
+  .section h2 {
+    margin-top: 0;
+    color: #2980b9;
+    font-size: 1.3em;
+    font-weight: 600;
+    border-left: 4px solid #f1c40f;
+    padding-left: 12px;
+    background: linear-gradient(90deg, #f9e79f 0%, #fff 100%);
+    border-radius: 4px;
+  }
+  .news-item {
+    margin-bottom: 22px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #eaeaea;
+  }
+  .news-item:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+  }
+  .news-item h3 {
+    margin: 0 0 5px 0;
+    color: #34495e;
+    font-size: 1.1em;
+    font-weight: 600;
+  }
+  .news-item p {
+    margin: 0;
+    color: #555;
+    font-size: 1em;
+  }
+  footer {
+    background: #34495e;
+    color: #fff;
+    text-align: center;
+    padding: 18px 0;
+    margin-top: 40px;
+    font-size: 1em;
+    letter-spacing: 0.5px;
+    border-radius: 16px 16px 0 0;
+  }
+  @media (max-width: 900px) {
+    .section {
+      max-width: 98%;
+      padding: 18px 8px 14px 8px;
+    }
+    nav ul li {
+      margin: 0 8px;
+    }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>Новости</h1>
+</header>
+<nav>
+  <ul>
+    <a href="{{ url_for('index') }}">Главная</a>
+     <a href="{{ url_for('news') }}">Новости</a>
+    <a href="{{ url_for('articles') }}">Статьи</a>
+    <a href="{{ url_for('contacts') }}">Контакты</a>
+  </ul>
+</nav>
+<div class="section" id="world">
+  <h2>Мир</h2>
+  <div class="news-item">
+    <h3>Мировые новости 1</h3>
+    <p>Краткое описание новости о мировых событиях.</p>
+  </div>
+  <div class="news-item">
+    <h3>Мировые новости 2</h3>
+    <p>Краткое описание второго события в мире.</p>
+  </div>
+</div>
+<div class="section" id="tech">
+  <h2>Технологии</h2>
+  <div class="news-item">
+    <h3>Технологическая новость 1</h3>
+    <p>Описание технологической новости.</p>
+  </div>
+  <div class="news-item">
+    <h3>Технологическая новость 2</h3>
+    <p>Описание второго технологического события.</p>
+  </div>
+</div>
+<div class="section" id="sports">
+  <h2>Спорт</h2>
+  <div class="news-item">
+    <h3>Спортивная новость 1</h3>
+    <p>Краткое описание спортивного события.</p>
+  </div>
+  <div class="news-item">
+    <h3>Спортивная новость 2</h3>
+    <p>Описание второго спортивного события.</p>
+  </div>
+</div>
+<footer>
+  <p>&copy; 2024 Новости</p>
+</footer>
+</body>
+</html>
